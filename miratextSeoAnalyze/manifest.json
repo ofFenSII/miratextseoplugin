@@ -1,0 +1,29 @@
+{
+  "id": "miratext",
+  "name": "Miratext SEO Analyzer",
+  "version": "1.0.0",
+  "description": "Анализ текстов конкурентов через Miratext: LSI-слова, фразы 2/3 слова, объём для ТЗ. Создание заказов на копирайтинг/рерайтинг.",
+  "author": {
+    "name": "your-name",
+    "url": "https://github.com/your-name"
+  },
+  "license": "MIT",
+  "entry": "index.js",
+  "teleton": ">=1.0.0",
+  "sdkVersion": ">=1.0.0",
+  "tools": [
+    { "name": "miratext_analyze", "description": "Анализирует тексты или URL конкурентов, возвращает LSI-слова, фразы 2/3 слова и минимальный объём для ТЗ" },
+    { "name": "miratext_create_order", "description": "Создаёт заказ на рерайтинг или копирайтинг на бирже Miratext" },
+    { "name": "miratext_balance", "description": "Проверяет баланс аккаунта Miratext" }
+  ],
+  "secrets": {
+    "api_key": {
+      "required": true,
+      "description": "API ключ Miratext (miratext.ru → Личный кабинет → Настройки → API)"
+    }
+  },
+  "permissions": ["bridge"],
+  "tags": ["seo", "copywriting", "content"],
+  "repository": "https://github.com/your-name/miratext-teleton-plugin",
+  "funding": null
+}
